@@ -1,6 +1,6 @@
-# ComfyUI on Kaggle - Universal Workflow Runner
+# ComfyUI on Kaggle
 
-Run **any** ComfyUI workflow on Kaggle's free GPU (Tesla T4 with 15GB VRAM) using this notebook!
+I set up [this Kaggle notebook](comfyui_chrono-edit.ipynb) to try an image-editing workflow on a T4. It installs upstream [ComfyUI](https://github.com/Comfy-Org/ComfyUI) and [ComfyUI Manager](https://github.com/ltdrdata/ComfyUI-Manager), redirects files to temporary storage, and opens the interface through Pinggy. Other workflows may require different nodes, models and more VRAM.
 
 ## 🚀 Quick Start
 
@@ -8,7 +8,7 @@ Run **any** ComfyUI workflow on Kaggle's free GPU (Tesla T4 with 15GB VRAM) usin
 2. Enable GPU: **Settings → Accelerator → GPU T4 x2**
 3. Enable Internet: **Settings → Internet → On**
 4. Run all cells
-5. Access ComfyUI through the Pinggy URL (printed after Cell 3)
+5. Open the Pinggy URL printed by the final launch cell. The tunnel gives access to that running interface. Use sample inputs you are comfortable sharing with the session.
 
 ## 📦 What's Included
 
@@ -16,12 +16,12 @@ This notebook provides:
 - ✅ Full ComfyUI installation with Manager
 - ✅ Storage optimization (uses `/tmp` for large files)
 - ✅ Public URL via Pinggy tunnel (no ngrok needed)
-- ✅ Support for **any workflow** - not limited to specific models!
+- A model-download cell you can adapt to a workflow’s requirements
 
 ## 🎯 Using Your Own Workflows
 
 ### Default Setup (Wan 2.1 Chrono Edit)
-The notebook comes pre-configured with Wan 2.1 models as an example, but you can easily swap these for any models you need.
+The download cell targets a Wan 2.1 Chrono Edit example. When switching workflows, check the model files, node requirements and memory budget together.
 
 ### Customizing Models (Cell 4)
 
@@ -96,16 +96,14 @@ downloads = [
 
 ## 💾 Storage Notes
 
-- Kaggle provides ~73GB disk space, but most is in `/tmp`
-- The notebook automatically symlinks `models/`, `input/`, and `output/` to `/tmp`
-- Large models (30GB+) work fine with this setup
-- Downloads resume automatically if interrupted
+- The storage cell redirects `models/`, `input/`, and `output/` to temporary storage under `/tmp`.
+- It can replace directories at those paths while creating links. Use a fresh notebook session or save any existing files before running the storage cell.
+- Save workflows, inputs and outputs before the session ends. Space, GPU availability and download behavior depend on the runtime.
 
 ## 🔧 Troubleshooting
 
 ### "Out of VRAM" errors
-- T4 has 15GB VRAM - some huge models may not fit
-- Try enabling `--lowvram` in Cell 3 if needed
+- Try a smaller workflow or checkpoint and reduce the image size. The launch cell does not set `--lowvram` by default.
 
 ### Models not loading
 - Check the Hugging Face URL is correct
@@ -122,7 +120,7 @@ downloads = [
 - **Save your workflow**: Download your workflow JSON before closing Kaggle
 - **Upload images**: Use the ComfyUI upload button to add input images
 - **Download outputs**: Generated images are in the output folder
-- **Session limit**: Kaggle sessions last ~9 hours max
+- **Session limits**: Check the current quota and runtime settings in Kaggle.
 
 ## 🆘 Need Help?
 
