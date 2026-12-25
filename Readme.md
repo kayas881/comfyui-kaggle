@@ -21,6 +21,10 @@ https://github.com/user-attachments/assets/05460fcf-a32a-4402-9f8c-16056629d020
 > [!TIP]
 > The first time, the page can look stuck on the ComfyUI logo. Do a hard refresh with **Ctrl+Shift+R** (**Cmd+Shift+R** on a Mac), and your workflow opens.
 
+| The link under the last cell | Stuck on the logo? Refresh | Your workflow |
+|---|---|---|
+| ![The link that the notebook shows when ComfyUI is ready](images/comfyui-link.webp) | ![A dark page with the Comfy logo](images/comfyui-logo.webp) | ![ComfyUI with the Z-Image workflow](images/comfyui-workflow.webp) |
+
 Results are saved in `/kaggle/working/output`. Download them before you stop the session, because Kaggle then empties its disk. To keep them for the next session instead, set *Persistence* to *Files only* in the same panel.
 
 ## Workflows
