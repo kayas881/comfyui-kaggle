@@ -9,7 +9,7 @@ https://github.com/user-attachments/assets/05460fcf-a32a-4402-9f8c-16056629d020
 *ComfyUI at work on Kaggle's T4s: change the prompt, press Run, watch the picture appear. The wait of 24 seconds is sped up.*
 
 > [!NOTE]
-> Rewritten on 25 December 2026 for ComfyUI 0.50, and run on Kaggle's two T4s the same day with Z-Image Turbo, both with the page and with `RUN`: [results and times](#how-long-it-takes). The recording was made inside the Kaggle session, so **the public link hasn't been tried yet**, and neither have the other workflows. Those were only opened, on a computer without a GPU, to check that none of their models are missing. If something doesn't work, please [open an issue](https://github.com/kayas881/comfyui-kaggle/issues/new) with the messages from the last cell.
+> Rewritten on 25 December 2026 for ComfyUI 0.50, and run on Kaggle's two T4s the same day with Z-Image Turbo, both with the page and with `RUN`: [results and times](#how-long-it-takes). The other workflows were only opened, on a computer without a GPU, to check that none of their models are missing. If something doesn't work, please [open an issue](https://github.com/kayas881/comfyui-kaggle/issues/new) with the messages from the last cell.
 
 ## Start
 
@@ -17,6 +17,9 @@ https://github.com/user-attachments/assets/05460fcf-a32a-4402-9f8c-16056629d020
 2. Under *Session options* on the right, set Accelerator to **GPU T4 x2** and turn Internet **on**. Kaggle asks for a verified phone number first.
 3. Choose your workflows in the first cell, then **Run All**.
 4. When everything is ready, a link appears under the last cell. It opens ComfyUI with your workflow. Press **Run**.
+
+> [!TIP]
+> The first time, the page can look stuck on the ComfyUI logo. Do a hard refresh with **Ctrl+Shift+R** (**Cmd+Shift+R** on a Mac), and your workflow opens.
 
 Results are saved in `/kaggle/working/output`. Download them before you stop the session, because Kaggle then empties its disk. To keep them for the next session instead, set *Persistence* to *Files only* in the same panel.
 
