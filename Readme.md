@@ -4,10 +4,12 @@
 
 This notebook runs [ComfyUI](https://github.com/Comfy-Org/ComfyUI) on Kaggle's two free T4 GPUs. You name one of ComfyUI's official workflows, and the notebook downloads the models it needs and opens it through a private link.
 
-![ComfyUI 0.50 with the Z-Image workflow, the way the notebook opens it](images/comfyui.webp)
+https://github.com/user-attachments/assets/05460fcf-a32a-4402-9f8c-16056629d020
+
+*ComfyUI at work on Kaggle's T4s: change the prompt, press Run, watch the picture appear. The wait of 24 seconds is sped up.*
 
 > [!NOTE]
-> Rewritten on 25 December 2026 for ComfyUI 0.50, and run on Kaggle's two T4s the same day. Using the `RUN` setting, it made pictures with Z-Image Turbo, the first one less than 4 minutes after *Run All*: [results and times](#how-long-it-takes). **The public link and the other workflows haven't been tried on Kaggle yet.** Those workflows were only opened, on a computer without a GPU, to check that none of their models are missing. If something doesn't work, please [open an issue](https://github.com/kayas881/comfyui-kaggle/issues/new) with the messages from the last cell.
+> Rewritten on 25 December 2026 for ComfyUI 0.50, and run on Kaggle's two T4s the same day with Z-Image Turbo, both with the page and with `RUN`: [results and times](#how-long-it-takes). The recording was made inside the Kaggle session, so **the public link hasn't been tried yet**, and neither have the other workflows. Those were only opened, on a computer without a GPU, to check that none of their models are missing. If something doesn't work, please [open an issue](https://github.com/kayas881/comfyui-kaggle/issues/new) with the messages from the last cell.
 
 ## Start
 
@@ -67,7 +69,7 @@ Measured on Kaggle on 25 December 2026, with Z-Image Turbo at 1024×1024 and 8 s
 |---|---|
 | Installing ComfyUI | 1 min 24 s |
 | Downloading the models, 12 GB | less than 1 min |
-| The first picture, including loading the models | 22 s |
+| The first picture, including loading the models | 22 to 34 s |
 | Another one with the same prompt | 18 s |
 | One with a new prompt | 18 s |
 
